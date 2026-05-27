@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diafora — Soluciones de Inteligencia Artificial</title>
+  <meta name="description" content="Implementamos soluciones innovadoras, personalizadas y automatizadas con Inteligencia Artificial para optimizar procesos, reducir costos y potenciar el crecimiento de empresas y marcas.">
+  <meta property="og:title" content="Diafora — AI Solutions">
+  <meta property="og:description" content="Soluciones de IA para empresas que quieren crecer sin trabajar el doble.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=20260530">
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+  <span class="splash-logo">Dia<span>fora</span></span>
+  <div class="splash-bar"></div>
+</div>
+
+<!-- Cursor -->
+<div class="cur-dot" id="cDot" aria-hidden="true"></div>
+<div class="cur-ring" id="cRing" aria-hidden="true"></div>
+
+<!-- Nav -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">Diafora</a>
+  <ul class="nav-links">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#portafolio">Portafolio</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/573128452582" class="btn nav-cta" target="_blank" rel="noopener">Agenda demo →</a>
+</nav>
+
+<!-- ─── HERO ─────────────────────────────── -->
+<section class="hero" id="inicio">
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-scanline" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <p class="hero-kicker reveal">Inteligencia Artificial · Automatización · Transformación Digital</p>
+    <h1 class="hero-title reveal reveal-d1">
+      <span class="plain">Tu empresa,</span><br>
+      <span class="grad">inteligente.</span>
+    </h1>
+    <p class="hero-sub reveal reveal-d2">
+      Implementamos soluciones innovadoras, personalizadas y automatizadas con Inteligencia Artificial para optimizar procesos, reducir costos y potenciar el crecimiento de tu negocio.
+    </p>
+    <div class="hero-actions reveal reveal-d3">
+      <a href="https://wa.me/573128452582" class="btn btn-primary" target="_blank" rel="noopener">Agenda una demo gratis</a>
+      <a href="#servicios" class="btn btn-ghost">Ver soluciones</a>
+    </div>
+  </div>
+
+  <div class="hero-metrics reveal reveal-d4" id="heroMetrics">
+    <div class="hero-metric">
+      <div class="metric-val">48h</div>
+      <div class="metric-lbl">para tu primera demo</div>
+    </div>
+    <div class="hero-metric">
+      <div class="metric-val">24/7</div>
+      <div class="metric-lbl">disponibilidad IA</div>
+    </div>
+    <div class="hero-metric">
+      <div class="metric-val">−40%</div>
+      <div class="metric-lbl">errores operativos</div>
+    </div>
+    <div class="hero-metric">
+      <div class="metric-val">0</div>
+      <div class="metric-lbl">código que necesitás</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─────────────────────────── -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="services-header">
+      <p class="sec-eyebrow">Lo que hacemos</p>
+      <h2 class="sec-title reveal">Soluciones IA<br>para cada necesidad.</h2>
+      <p class="sec-sub reveal">No vendemos tecnología por vender. Identificamos el problema real de tu operación y lo resolvemos con IA a medida.</p>
+    </div>
+    <div class="services-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<!-- ─── WHY ──────────────────────────────── -->
+<section class="why" id="nosotros">
+  <div class="container">
+    <div class="why-inner">
+      <div>
+        <p class="sec-eyebrow">Por qué Diafora</p>
+        <h2 class="sec-title reveal">No somos una<br>agencia más.</h2>
+        <p class="sec-sub reveal" style="margin-bottom:2rem;">Somos especialistas en implementación de IA aplicada al negocio real — no en vender herramientas.</p>
+        <div class="why-values" id="whyValues"></div>
+      </div>
+      <div class="why-visual reveal">
+        <div class="dash-header">
+          <div class="dash-dots">
+            <div class="dash-dot"></div>
+            <div class="dash-dot"></div>
+            <div class="dash-dot"></div>
+          </div>
+          <div class="dash-label">diafora — dashboard</div>
+        </div>
+        <div class="dash-body">
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Pedidos procesados hoy</span>
+            <span class="dash-stat-val">247</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Ahorro en operación</span>
+            <span class="dash-stat-val">38%</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Tiempo respuesta IA</span>
+            <span class="dash-stat-val">1.2s</span>
+          </div>
+          <div>
+            <div class="dash-chart" id="dashChart"></div>
+            <div class="dash-chart-lbl">Automatizaciones por hora — hoy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PORTFOLIO ────────────────────────── -->
+<section class="portfolio" id="portafolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <p class="sec-eyebrow">Portafolio</p>
+      <h2 class="sec-title reveal">Lo que hemos<br>construido.</h2>
+      <p class="sec-sub reveal">Cada proyecto adaptado al negocio. Sin plantillas genéricas.</p>
+    </div>
+    <div class="portfolio-grid" id="portGrid"></div>
+  </div>
+</section>
+
+<!-- ─── PROCESS ──────────────────────────── -->
+<section class="process" id="proceso">
+  <div class="container">
+    <div class="process-inner">
+      <div>
+        <p class="sec-eyebrow">El proceso</p>
+        <h2 class="sec-title reveal">Simple.<br>Sin sorpresas.</h2>
+        <p class="sec-sub reveal" style="margin-bottom:2rem;">No necesitás saber de tecnología. Nosotros nos encargamos de todo.</p>
+        <div class="process-steps" id="procSteps"></div>
+      </div>
+      <div class="why-visual reveal">
+        <div class="dash-header">
+          <div class="dash-dots">
+            <div class="dash-dot"></div>
+            <div class="dash-dot"></div>
+            <div class="dash-dot"></div>
+          </div>
+          <div class="dash-label">diafora — automatización activa</div>
+        </div>
+        <div class="dash-body">
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Flujos activos</span>
+            <span class="dash-stat-val">12</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Mensajes respondidos hoy</span>
+            <span class="dash-stat-val">89</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-lbl">Uptime del sistema</span>
+            <span class="dash-stat-val">99.9%</span>
+          </div>
+          <div>
+            <div class="dash-chart" id="dashChart2"></div>
+            <div class="dash-chart-lbl">Respuestas automáticas — esta semana</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ──────────────────────────────── -->
+<section class="cta-section" id="contacto">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="cta-inner">
+    <p class="cta-eyebrow">¿Empezamos?</p>
+    <h2 class="cta-title reveal">Tu demo,<br><em>gratis.</em></h2>
+    <p class="cta-sub reveal">48 horas y te mostramos exactamente cómo quedaría la solución para tu negocio. Sin costo. Sin compromiso.</p>
+    <div class="cta-buttons reveal">
+      <a href="https://wa.me/573128452582" class="btn btn-primary" target="_blank" rel="noopener">💬 WhatsApp directo</a>
+      <a href="mailto:sebastianmarinde@gmail.com" class="btn btn-ghost">✉️ sebastianmarinde@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <span class="footer-logo">Diafora</span>
+  <p class="footer-copy">© 2026 · Medellín, Colombia · AI Solutions</p>
+  <div class="footer-links">
+    <a href="https://wa.me/573128452582" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="mailto:sebastianmarinde@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script defer src="main.js?v=20260530"></script>
+</body>
+</html>
